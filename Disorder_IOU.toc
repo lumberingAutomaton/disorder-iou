@@ -1,0 +1,14 @@
+## Interface: 16001
+## Title: Disorder - IOU
+## Category: Disorder
+## Notes: Tracks value moving between your characters and others, by mail and trade, and what auctions cost you.
+## Version: 0.4.0
+## SavedVariables: Disorder_IOUDB
+## OptionalDeps: Auctionator
+
+Core.lua
+Ledger.lua
+Auctions.lua
+Window.lua
+Command.lua
+Probe.lua
